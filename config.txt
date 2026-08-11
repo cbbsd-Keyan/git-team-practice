@@ -1,1 +1,1 @@
-sample rate = 100
+sample rate = 200
