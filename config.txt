@@ -1,1 +1,1 @@
-SAMPLE_RATE=50
+sample rate = 100
